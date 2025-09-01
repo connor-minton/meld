@@ -1,0 +1,3607 @@
+{
+  "Commands": {
+    "Blitz": {
+      "Type": "Attack",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Slot Edge",
+          "Slot2": "Quick Blitz",
+          "Rare": false,
+          "AbilityType": "O",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Slot Edge",
+          "Slot2": "Stun Edge",
+          "Rare": false,
+          "AbilityType": "K",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Barrier Surge",
+          "Slot2": "Wishing Edge",
+          "Rare": false,
+          "AbilityType": "P",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        }
+      ]
+    },
+    "Meteor Crash": {
+      "Type": "Attack",
+      "Terra": true,
+      "Ventus": false,
+      "Aqua": false,
+      "Recipes": [
+        {
+          "Slot1": "Blitz",
+          "Slot2": "Quake",
+          "Rare": false,
+          "AbilityType": "N",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Fire Strike",
+          "Slot2": "Brutal Blast",
+          "Rare": false,
+          "AbilityType": "D",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        }
+      ]
+    },
+    "Magic Hour": {
+      "Type": "Attack",
+      "Terra": false,
+      "Ventus": false,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Blitz",
+          "Slot2": "Zero Graviga",
+          "Rare": false,
+          "AbilityType": "O",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Barrier Surge",
+          "Slot2": "Aeroga",
+          "Rare": false,
+          "AbilityType": "N",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        }
+      ]
+    },
+    "Fire Dash": {
+      "Type": "Attack",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Sliding Dash",
+          "Slot2": "Fire",
+          "Rare": false,
+          "AbilityType": "D",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Sliding Dash",
+          "Slot2": "Fira",
+          "Rare": false,
+          "AbilityType": "C",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Confusion Strike",
+          "Slot2": "Fire",
+          "Rare": false,
+          "AbilityType": "D",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Dark Haze": {
+      "Type": "Attack",
+      "Terra": true,
+      "Ventus": false,
+      "Aqua": false,
+      "Recipes": [
+        {
+          "Slot1": "Fire Dash",
+          "Slot2": "Zero Gravira",
+          "Rare": false,
+          "AbilityType": "D",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Fire Dash",
+          "Slot2": "Blackout",
+          "Rare": false,
+          "AbilityType": "A",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Fire Surge",
+          "Slot2": "Zero Gravity",
+          "Rare": false,
+          "AbilityType": "C",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        }
+      ]
+    },
+    "Sonic Blade": {
+      "Type": "Attack",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Blitz",
+          "Slot2": "Air Slide",
+          "Rare": false,
+          "AbilityType": "N",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Fire Dash",
+          "Slot2": "Thunder Surge",
+          "Rare": false,
+          "AbilityType": "K",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Blitz",
+          "Slot2": "Dark Haze",
+          "Rare": false,
+          "AbilityType": "D",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        }
+      ]
+    },
+    "Chaos Blade": {
+      "Type": "Attack",
+      "Terra": true,
+      "Ventus": false,
+      "Aqua": false,
+      "Recipes": [
+        {
+          "Slot1": "Dark Haze",
+          "Slot2": "Sonic Blade",
+          "Rare": false,
+          "AbilityType": "B",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        }
+      ]
+    },
+    "Zantetsuken": {
+      "Type": "Attack",
+      "Terra": true,
+      "Ventus": false,
+      "Aqua": false,
+      "Recipes": [
+        {
+          "Slot1": "Stopga",
+          "Slot2": "Dark Haze",
+          "Rare": false,
+          "AbilityType": "B",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Stopga",
+          "Slot2": "Sonic Blade",
+          "Rare": false,
+          "AbilityType": "F",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        }
+      ]
+    },
+    "Strike Raid": {
+      "Type": "Attack",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Quick Blitz",
+          "Slot2": "Sliding Dash",
+          "Rare": false,
+          "AbilityType": "O",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Freeze Raid": {
+      "Type": "Attack",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Strike Raid",
+          "Slot2": "Blizzara",
+          "Rare": false,
+          "AbilityType": "I",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Blizzard Edge",
+          "Slot2": "Binding Strike",
+          "Rare": false,
+          "AbilityType": "K",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Treasure Raid": {
+      "Type": "Attack",
+      "Terra": false,
+      "Ventus": true,
+      "Aqua": false,
+      "Recipes": [
+        {
+          "Slot1": "Slot Edge",
+          "Slot2": "Strike Raid",
+          "Rare": false,
+          "AbilityType": "O",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Slot Edge",
+          "Slot2": "Magnet",
+          "Rare": false,
+          "AbilityType": "D",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Slot Edge",
+          "Slot2": "Magnera",
+          "Rare": false,
+          "AbilityType": "K",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        }
+      ]
+    },
+    "Spark Raid": {
+      "Type": "Attack",
+      "Terra": false,
+      "Ventus": true,
+      "Aqua": false,
+      "Recipes": [
+        {
+          "Slot1": "Magnega",
+          "Slot2": "Freeze Raid",
+          "Rare": false,
+          "AbilityType": "J",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Magnega",
+          "Slot2": "Treasure Raid",
+          "Rare": false,
+          "AbilityType": "N",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Dodge Roll",
+          "Slot2": "Thunder Surge",
+          "Rare": true,
+          "AbilityType": "P",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Dodge Roll",
+          "Slot2": "Thundaga",
+          "Rare": true,
+          "AbilityType": "L",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Dodge Roll",
+          "Slot2": "Stun Block",
+          "Rare": true,
+          "AbilityType": "L",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        }
+      ]
+    },
+    "Wind Raid": {
+      "Type": "Attack",
+      "Terra": false,
+      "Ventus": true,
+      "Aqua": false,
+      "Recipes": [
+        {
+          "Slot1": "Aeroga",
+          "Slot2": "Freeze Raid",
+          "Rare": false,
+          "AbilityType": "B",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Aeroga",
+          "Slot2": "Treasure Raid",
+          "Rare": false,
+          "AbilityType": "F",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        }
+      ]
+    },
+    "Fire Surge": {
+      "Type": "Attack",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Fire Dash",
+          "Slot2": "Ignite",
+          "Rare": false,
+          "AbilityType": "D",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Fira",
+          "Slot2": "Fire Strike",
+          "Rare": false,
+          "AbilityType": "A",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Fira",
+          "Slot2": "Confusion Strike",
+          "Rare": false,
+          "AbilityType": "O",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Fira",
+          "Slot2": "Binding Strike",
+          "Rare": false,
+          "AbilityType": "K",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Barrier Surge": {
+      "Type": "Attack",
+      "Terra": false,
+      "Ventus": false,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Barrier",
+          "Slot2": "Fire Dash",
+          "Rare": false,
+          "AbilityType": "D",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Barrier",
+          "Slot2": "Stun Edge",
+          "Rare": false,
+          "AbilityType": "K",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        }
+      ]
+    },
+    "Thunder Surge": {
+      "Type": "Attack",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Thundara",
+          "Slot2": "Fire Dash",
+          "Rare": false,
+          "AbilityType": "D",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Thundara",
+          "Slot2": "Freeze Raid",
+          "Rare": false,
+          "AbilityType": "G",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Thundara",
+          "Slot2": "Stun Edge",
+          "Rare": false,
+          "AbilityType": "I",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Thundara",
+          "Slot2": "Confusion Strike",
+          "Rare": false,
+          "AbilityType": "I",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Aerial Slam": {
+      "Type": "Attack",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Fire Dash",
+          "Slot2": "High Jump",
+          "Rare": false,
+          "AbilityType": "A",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Fire Surge",
+          "Slot2": "Aero",
+          "Rare": false,
+          "AbilityType": "D",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Fire Strike",
+          "Slot2": "Aerora",
+          "Rare": false,
+          "AbilityType": "C",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Ars Solum": {
+      "Type": "Attack",
+      "Terra": true,
+      "Ventus": false,
+      "Aqua": false,
+      "Recipes": [
+        {
+          "Slot1": "Dark Haze",
+          "Slot2": "Sonic Blade",
+          "Rare": true,
+          "AbilityType": "B",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Dark Haze",
+          "Slot2": "Stopga",
+          "Rare": true,
+          "AbilityType": "B",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Sonic Blade",
+          "Slot2": "Stopga",
+          "Rare": true,
+          "AbilityType": "K",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Thunder",
+          "Slot2": "Sliding Dash",
+          "Rare": true,
+          "AbilityType": "K",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Thunder",
+          "Slot2": "Strike Raid",
+          "Rare": true,
+          "AbilityType": "L",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Thundara",
+          "Slot2": "Strike Raid",
+          "Rare": true,
+          "AbilityType": "K",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Thundara",
+          "Slot2": "Confusion Strike",
+          "Rare": true,
+          "AbilityType": "I",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        }
+      ]
+    },
+    "Ars Arcanum": {
+      "Type": "Attack",
+      "Terra": false,
+      "Ventus": true,
+      "Aqua": false,
+      "Recipes": [
+        {
+          "Slot1": "Blitz",
+          "Slot2": "Aerial Slam",
+          "Rare": false,
+          "AbilityType": "F",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Quick Blitz",
+          "Slot2": "Slot Edge",
+          "Rare": true,
+          "AbilityType": "O",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Quick Blitz",
+          "Slot2": "Blizzard",
+          "Rare": true,
+          "AbilityType": "G",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Quick Blitz",
+          "Slot2": "Blizzara",
+          "Rare": true,
+          "AbilityType": "H",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Sliding Dash",
+          "Slot2": "Blizzard",
+          "Rare": true,
+          "AbilityType": "E",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Sliding Dash",
+          "Slot2": "Blizzara",
+          "Rare": true,
+          "AbilityType": "G",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Cura",
+          "Slot2": "Poison Edge",
+          "Rare": true,
+          "AbilityType": "P",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Cura",
+          "Slot2": "Blizzard Edge",
+          "Rare": true,
+          "AbilityType": "G",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Fire Strike",
+          "Slot2": "Aerora",
+          "Rare": true,
+          "AbilityType": "C",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        }
+      ]
+    },
+    "Time Splicer": {
+      "Type": "Attack",
+      "Terra": false,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Aerial Slam",
+          "Slot2": "Stopga",
+          "Rare": false,
+          "AbilityType": "F",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Stun Edge",
+          "Slot2": "Slot Edge",
+          "Rare": true,
+          "AbilityType": "K",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Barrier Surge",
+          "Slot2": "Wishing Edge",
+          "Rare": true,
+          "AbilityType": "P",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Stopga",
+          "Slot2": "Barrier",
+          "Rare": true,
+          "AbilityType": "C",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        }
+      ]
+    },
+    "Poison Edge": {
+      "Type": "Attack",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Poison",
+          "Slot2": "Quick Blitz",
+          "Rare": false,
+          "AbilityType": "O",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Poison",
+          "Slot2": "Sliding Dash",
+          "Rare": false,
+          "AbilityType": "K",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Poison",
+          "Slot2": "Strike Raid",
+          "Rare": false,
+          "AbilityType": "D",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Wishing Edge": {
+      "Type": "Attack",
+      "Terra": false,
+      "Ventus": false,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Barrier Surge",
+          "Slot2": "Strike Raid",
+          "Rare": false,
+          "AbilityType": "O",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Barrier Surge",
+          "Slot2": "Stun Edge",
+          "Rare": false,
+          "AbilityType": "K",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Stun Edge",
+          "Slot2": "Binding Strike",
+          "Rare": false,
+          "AbilityType": "J",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        }
+      ]
+    },
+    "Blizzard Edge": {
+      "Type": "Attack",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Quick Blitz",
+          "Slot2": "Blizzard",
+          "Rare": false,
+          "AbilityType": "G",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Quick Blitz",
+          "Slot2": "Blizzara",
+          "Rare": false,
+          "AbilityType": "H",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Sliding Dash",
+          "Slot2": "Blizzard",
+          "Rare": false,
+          "AbilityType": "E",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Sliding Dash",
+          "Slot2": "Blizzara",
+          "Rare": false,
+          "AbilityType": "G",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Stun Edge": {
+      "Type": "Attack",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Sliding Dash",
+          "Slot2": "Thunder",
+          "Rare": false,
+          "AbilityType": "K",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Strike Raid",
+          "Slot2": "Thunder",
+          "Rare": false,
+          "AbilityType": "L",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Strike Raid",
+          "Slot2": "Thundara",
+          "Rare": false,
+          "AbilityType": "K",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Slot Edge": {
+      "Type": "Attack",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Cura",
+          "Slot2": "Poison Edge",
+          "Rare": false,
+          "AbilityType": "P",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Cura",
+          "Slot2": "Blizzard Edge",
+          "Rare": false,
+          "AbilityType": "G",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Curaga",
+          "Slot2": "Renewal Block",
+          "Rare": false,
+          "AbilityType": "N",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Curaga",
+          "Slot2": "Focus Block",
+          "Rare": false,
+          "AbilityType": "P",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Curaga",
+          "Slot2": "Renewal Barrier",
+          "Rare": false,
+          "AbilityType": "N",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Curaga",
+          "Slot2": "Focus Barrier",
+          "Rare": false,
+          "AbilityType": "P",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Wishing Edge",
+          "Slot2": "Cure",
+          "Rare": false,
+          "AbilityType": "O",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        }
+      ]
+    },
+    "Fire Strike": {
+      "Type": "Attack",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Poison Edge",
+          "Slot2": "Fira",
+          "Rare": false,
+          "AbilityType": "D",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Stun Edge",
+          "Slot2": "Fire",
+          "Rare": false,
+          "AbilityType": "K",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Wishing Edge",
+          "Slot2": "Ignite",
+          "Rare": false,
+          "AbilityType": "A",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        }
+      ]
+    },
+    "Confusion Strike": {
+      "Type": "Attack",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Confuse",
+          "Slot2": "Quick Blitz",
+          "Rare": false,
+          "AbilityType": "O",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Confuse",
+          "Slot2": "Strike Raid",
+          "Rare": false,
+          "AbilityType": "G",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Sliding Dash",
+          "Slot2": "Zero Gravity",
+          "Rare": false,
+          "AbilityType": "K",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Binding Strike": {
+      "Type": "Attack",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Bind",
+          "Slot2": "Quick Blitz",
+          "Rare": false,
+          "AbilityType": "K",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Bind",
+          "Slot2": "Strike Raid",
+          "Rare": false,
+          "AbilityType": "O",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Stun Edge",
+          "Slot2": "Zero Gravity",
+          "Rare": false,
+          "AbilityType": "I",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Brutal Blast": {
+      "Type": "Attack",
+      "Terra": true,
+      "Ventus": false,
+      "Aqua": false,
+      "Recipes": [
+        {
+          "Slot1": "Stun Edge",
+          "Slot2": "Mine Shield",
+          "Rare": false,
+          "AbilityType": "O",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Binding Strike",
+          "Slot2": "Mine Square",
+          "Rare": false,
+          "AbilityType": "L",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        }
+      ]
+    },
+    "Tornado Strike": {
+      "Type": "Attack",
+      "Terra": false,
+      "Ventus": true,
+      "Aqua": false,
+      "Recipes": [
+        {
+          "Slot1": "Aeroga",
+          "Slot2": "Confusion Strike",
+          "Rare": false,
+          "AbilityType": "G",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Aeroga",
+          "Slot2": "Binding Strike",
+          "Rare": false,
+          "AbilityType": "F",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        }
+      ]
+    },
+    "Magnet Spiral": {
+      "Type": "Attack",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Binding Strike",
+          "Slot2": "Collision Magnet",
+          "Rare": false,
+          "AbilityType": "K",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Binding Strike",
+          "Slot2": "Magnega",
+          "Rare": false,
+          "AbilityType": "J",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Magnera",
+          "Slot2": "Quick Blitz",
+          "Rare": true,
+          "AbilityType": "K",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Magnera",
+          "Slot2": "Stun Edge",
+          "Rare": true,
+          "AbilityType": "L",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Zero Gravira",
+          "Slot2": "Magnet",
+          "Rare": true,
+          "AbilityType": "I",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Windcutter": {
+      "Type": "Attack",
+      "Terra": true,
+      "Ventus": false,
+      "Aqua": false,
+      "Recipes": [
+        {
+          "Slot1": "Aeroga",
+          "Slot2": "Binding Strike",
+          "Rare": false,
+          "AbilityType": "F",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Aeroga",
+          "Slot2": "Confusion Strike",
+          "Rare": false,
+          "AbilityType": "G",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        }
+      ]
+    },
+    "Limit Storm": {
+      "Type": "Attack",
+      "Terra": true,
+      "Ventus": false,
+      "Aqua": false,
+      "Recipes": [
+        {
+          "Slot1": "Brutal Blast",
+          "Slot2": "Confusion Strike",
+          "Rare": false,
+          "AbilityType": "G",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Brutal Blast",
+          "Slot2": "Binding Strike",
+          "Rare": false,
+          "AbilityType": "D",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        }
+      ]
+    },
+    "Salvation": {
+      "Type": "Attack",
+      "Terra": false,
+      "Ventus": true,
+      "Aqua": false,
+      "Recipes": [
+        {
+          "Slot1": "Wind Raid",
+          "Slot2": "Curaga",
+          "Rare": false,
+          "AbilityType": "N",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        }
+      ]
+    },
+    "Collision Magnet": {
+      "Type": "Attack",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Magnera",
+          "Slot2": "Quick Blitz",
+          "Rare": false,
+          "AbilityType": "K",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Magnera",
+          "Slot2": "Stun Edge",
+          "Rare": false,
+          "AbilityType": "L",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Zero Gravira",
+          "Slot2": "Magnet",
+          "Rare": false,
+          "AbilityType": "I",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Geo Impact": {
+      "Type": "Attack",
+      "Terra": true,
+      "Ventus": false,
+      "Aqua": false,
+      "Recipes": [
+        {
+          "Slot1": "Brutal Blast",
+          "Slot2": "Brutal Blast",
+          "Rare": false,
+          "AbilityType": "N",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        }
+      ]
+    },
+    "Sacrifice": {
+      "Type": "Attack",
+      "Terra": true,
+      "Ventus": false,
+      "Aqua": false,
+      "Recipes": [
+        {
+          "Slot1": "Warp",
+          "Slot2": "Dark Haze",
+          "Rare": false,
+          "AbilityType": "B",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Warp",
+          "Slot2": "Poison Edge",
+          "Rare": false,
+          "AbilityType": "D",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        }
+      ]
+    },
+    "Break Time": {
+      "Type": "Attack",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Curaga",
+          "Slot2": "Renewal Block",
+          "Rare": true,
+          "AbilityType": "N",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Curaga",
+          "Slot2": "Focus Block",
+          "Rare": true,
+          "AbilityType": "P",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Curaga",
+          "Slot2": "Renewal Barrier",
+          "Rare": true,
+          "AbilityType": "N",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Curaga",
+          "Slot2": "Focus Barrier",
+          "Rare": true,
+          "AbilityType": "P",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        }
+      ]
+    },
+    "Fira": {
+      "Type": "Magic",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Fire",
+          "Slot2": "Fire Dash",
+          "Rare": false,
+          "AbilityType": "D",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Fire",
+          "Slot2": "Fire Strike",
+          "Rare": false,
+          "AbilityType": "D",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Fire",
+          "Slot2": "Fire",
+          "Rare": false,
+          "AbilityType": "A",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Fire",
+          "Slot2": "Ignite",
+          "Rare": false,
+          "AbilityType": "C",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Firaga": {
+      "Type": "Magic",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Fira",
+          "Slot2": "Fire Dash",
+          "Rare": false,
+          "AbilityType": "D",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Fira",
+          "Slot2": "Fire",
+          "Rare": false,
+          "AbilityType": "A",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Fira",
+          "Slot2": "Fira",
+          "Rare": false,
+          "AbilityType": "B",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Dark Firaga": {
+      "Type": "Magic",
+      "Terra": true,
+      "Ventus": false,
+      "Aqua": false,
+      "Recipes": [
+        {
+          "Slot1": "Firaga",
+          "Slot2": "Dark Haze",
+          "Rare": false,
+          "AbilityType": "D",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Firaga",
+          "Slot2": "Blackout",
+          "Rare": false,
+          "AbilityType": "B",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        }
+      ]
+    },
+    "Fission Firaga": {
+      "Type": "Magic",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Fira",
+          "Slot2": "Aeroga",
+          "Rare": false,
+          "AbilityType": "A",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Firaga",
+          "Slot2": "Aerora",
+          "Rare": false,
+          "AbilityType": "A",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Firaga",
+          "Slot2": "Aeroga",
+          "Rare": false,
+          "AbilityType": "B",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Triple Firaga": {
+      "Type": "Magic",
+      "Terra": false,
+      "Ventus": false,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Firaga",
+          "Slot2": "Blitz",
+          "Rare": false,
+          "AbilityType": "D",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Firaga",
+          "Slot2": "Fira",
+          "Rare": false,
+          "AbilityType": "A",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Firaga",
+          "Slot2": "Firaga",
+          "Rare": false,
+          "AbilityType": "B",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        }
+      ]
+    },
+    "Crawling Fire": {
+      "Type": "Magic",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Firaga",
+          "Slot2": "Slow",
+          "Rare": false,
+          "AbilityType": "A",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Firaga",
+          "Slot2": "Stopra",
+          "Rare": false,
+          "AbilityType": "D",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Firaga",
+          "Slot2": "Stopga",
+          "Rare": false,
+          "AbilityType": "B",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Blizzara": {
+      "Type": "Magic",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Blizzard",
+          "Slot2": "Strike Raid",
+          "Rare": false,
+          "AbilityType": "G",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Blizzard",
+          "Slot2": "Blizzard Edge",
+          "Rare": false,
+          "AbilityType": "G",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Blizzard",
+          "Slot2": "Blizzard",
+          "Rare": false,
+          "AbilityType": "E",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Blizzard",
+          "Slot2": "Aero",
+          "Rare": false,
+          "AbilityType": "H",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Blizzaga": {
+      "Type": "Magic",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": false,
+      "Recipes": [
+        {
+          "Slot1": "Blizzara",
+          "Slot2": "Blizzard Edge",
+          "Rare": false,
+          "AbilityType": "G",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Blizzara",
+          "Slot2": "Blizzard",
+          "Rare": false,
+          "AbilityType": "E",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Blizzara",
+          "Slot2": "Blizzara",
+          "Rare": false,
+          "AbilityType": "F",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Triple Blizzaga": {
+      "Type": "Magic",
+      "Terra": false,
+      "Ventus": false,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Blizzaga",
+          "Slot2": "Blitz",
+          "Rare": false,
+          "AbilityType": "G",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Blizzaga",
+          "Slot2": "Blizzara",
+          "Rare": false,
+          "AbilityType": "E",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Blizzaga",
+          "Slot2": "Blizzaga",
+          "Rare": false,
+          "AbilityType": "F",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        }
+      ]
+    },
+    "Thundara": {
+      "Type": "Magic",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Thunder",
+          "Slot2": "Stun Edge",
+          "Rare": false,
+          "AbilityType": "K",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Thunder",
+          "Slot2": "Thunder",
+          "Rare": false,
+          "AbilityType": "I",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Zero Gravity",
+          "Slot2": "Magnet",
+          "Rare": false,
+          "AbilityType": "L",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Thundaga": {
+      "Type": "Magic",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Thundara",
+          "Slot2": "Binding Strike",
+          "Rare": false,
+          "AbilityType": "K",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Thundara",
+          "Slot2": "Thunder",
+          "Rare": false,
+          "AbilityType": "I",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Thundara",
+          "Slot2": "Thundara",
+          "Rare": false,
+          "AbilityType": "J",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Thundaga Shot": {
+      "Type": "Magic",
+      "Terra": false,
+      "Ventus": false,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Thundaga",
+          "Slot2": "Strike Raid",
+          "Rare": false,
+          "AbilityType": "I",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Thundaga",
+          "Slot2": "Freeze Raid",
+          "Rare": false,
+          "AbilityType": "E",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Thundaga",
+          "Slot2": "Firaga",
+          "Rare": false,
+          "AbilityType": "A",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        }
+      ]
+    },
+    "Cura": {
+      "Type": "Magic",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Cure",
+          "Slot2": "Thunder",
+          "Rare": false,
+          "AbilityType": "I",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Cure",
+          "Slot2": "Cure",
+          "Rare": false,
+          "AbilityType": "M",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Cure",
+          "Slot2": "Aero",
+          "Rare": false,
+          "AbilityType": "O",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Curaga": {
+      "Type": "Magic",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Cura",
+          "Slot2": "Cure",
+          "Rare": false,
+          "AbilityType": "M",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Cura",
+          "Slot2": "Cura",
+          "Rare": false,
+          "AbilityType": "N",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Mine Shield": {
+      "Type": "Magic",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Fira",
+          "Slot2": "Zero Gravity",
+          "Rare": false,
+          "AbilityType": "A",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Ignite",
+          "Slot2": "Stop",
+          "Rare": false,
+          "AbilityType": "D",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Block",
+          "Slot2": "Fira",
+          "Rare": false,
+          "AbilityType": "C",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Block",
+          "Slot2": "Stopra",
+          "Rare": false,
+          "AbilityType": "M",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": false
+        }
+      ]
+    },
+    "Mine Square": {
+      "Type": "Magic",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Fira",
+          "Slot2": "Stop",
+          "Rare": false,
+          "AbilityType": "A",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Aerora",
+          "Slot2": "Ignite",
+          "Rare": false,
+          "AbilityType": "D",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Barrier",
+          "Slot2": "Fira",
+          "Rare": false,
+          "AbilityType": "C",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Barrier",
+          "Slot2": "Stopra",
+          "Rare": false,
+          "AbilityType": "M",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        }
+      ]
+    },
+    "Seeker Mine": {
+      "Type": "Magic",
+      "Terra": false,
+      "Ventus": false,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Mine Shield",
+          "Slot2": "Mine Square",
+          "Rare": false,
+          "AbilityType": "B",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Mine Shield",
+          "Slot2": "Magnega",
+          "Rare": false,
+          "AbilityType": "C",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Mine Square",
+          "Slot2": "Magnega",
+          "Rare": false,
+          "AbilityType": "D",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        }
+      ]
+    },
+    "Zero Gravira": {
+      "Type": "Magic",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Zero Gravity",
+          "Slot2": "Thunder",
+          "Rare": false,
+          "AbilityType": "I",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Zero Gravity",
+          "Slot2": "Zero Gravity",
+          "Rare": false,
+          "AbilityType": "M",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Magnet",
+          "Slot2": "Aero",
+          "Rare": false,
+          "AbilityType": "P",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Zero Graviga": {
+      "Type": "Magic",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Zero Gravira",
+          "Slot2": "Thundara",
+          "Rare": false,
+          "AbilityType": "I",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Zero Gravira",
+          "Slot2": "Zero Gravity",
+          "Rare": false,
+          "AbilityType": "M",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Zero Gravira",
+          "Slot2": "Zero Gravira",
+          "Rare": false,
+          "AbilityType": "N",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Magnera": {
+      "Type": "Magic",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Magnet",
+          "Slot2": "Stun Edge",
+          "Rare": false,
+          "AbilityType": "K",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Magnet",
+          "Slot2": "Thunder",
+          "Rare": false,
+          "AbilityType": "I",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Magnet",
+          "Slot2": "Magnet",
+          "Rare": false,
+          "AbilityType": "M",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Magnega": {
+      "Type": "Magic",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Magnera",
+          "Slot2": "Magnet",
+          "Rare": false,
+          "AbilityType": "I",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Magnera",
+          "Slot2": "Magnera",
+          "Rare": false,
+          "AbilityType": "J",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Munny Magnet": {
+      "Type": "Magic",
+      "Terra": false,
+      "Ventus": false,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Magnera",
+          "Slot2": "Wishing Edge",
+          "Rare": false,
+          "AbilityType": "K",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Magnera",
+          "Slot2": "Thundara",
+          "Rare": false,
+          "AbilityType": "I",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        }
+      ]
+    },
+    "Energy Magnet": {
+      "Type": "Magic",
+      "Terra": false,
+      "Ventus": false,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Magnera",
+          "Slot2": "Cure",
+          "Rare": false,
+          "AbilityType": "M",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Magnera",
+          "Slot2": "Cura",
+          "Rare": false,
+          "AbilityType": "N",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        }
+      ]
+    },
+    "D-Link Magnet": {
+      "Type": "Magic",
+      "Terra": false,
+      "Ventus": false,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Magnera",
+          "Slot2": "Zero Gravira",
+          "Rare": false,
+          "AbilityType": "L",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Magnera",
+          "Slot2": "Stopra",
+          "Rare": false,
+          "AbilityType": "I",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        }
+      ]
+    },
+    "Aerora": {
+      "Type": "Magic",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Aero",
+          "Slot2": "Quick Blitz",
+          "Rare": false,
+          "AbilityType": "G",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Aero",
+          "Slot2": "Thunder",
+          "Rare": false,
+          "AbilityType": "I",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Aero",
+          "Slot2": "Aero",
+          "Rare": false,
+          "AbilityType": "E",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Aeroga": {
+      "Type": "Magic",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Aerora",
+          "Slot2": "Quick Blitz",
+          "Rare": false,
+          "AbilityType": "O",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Aerora",
+          "Slot2": "Aero",
+          "Rare": false,
+          "AbilityType": "M",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Aerora",
+          "Slot2": "Aerora",
+          "Rare": false,
+          "AbilityType": "N",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Warp": {
+      "Type": "Magic",
+      "Terra": true,
+      "Ventus": false,
+      "Aqua": false,
+      "Recipes": [
+        {
+          "Slot1": "Zero Gravira",
+          "Slot2": "Thundara",
+          "Rare": true,
+          "AbilityType": "I",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Zero Gravira",
+          "Slot2": "Zero Gravity",
+          "Rare": true,
+          "AbilityType": "M",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Zero Gravira",
+          "Slot2": "Zero Gravira",
+          "Rare": true,
+          "AbilityType": "N",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Zero Gravity",
+          "Slot2": "Thunder",
+          "Rare": true,
+          "AbilityType": "I",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Zero Gravity",
+          "Slot2": "Zero Gravity",
+          "Rare": true,
+          "AbilityType": "M",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Magnet",
+          "Slot2": "Aero",
+          "Rare": true,
+          "AbilityType": "P",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        }
+      ]
+    },
+    "Faith": {
+      "Type": "Magic",
+      "Terra": false,
+      "Ventus": true,
+      "Aqua": false,
+      "Recipes": [
+        {
+          "Slot1": "Wind Raid",
+          "Slot2": "Break Time",
+          "Rare": false,
+          "AbilityType": "N",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        }
+      ]
+    },
+    "Deep Freeze": {
+      "Type": "Magic",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Blizzaga",
+          "Slot2": "Freeze Raid",
+          "Rare": false,
+          "AbilityType": "G",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Blizzaga",
+          "Slot2": "Binding Strike",
+          "Rare": false,
+          "AbilityType": "H",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Blizzaga",
+          "Slot2": "Triple Blizzaga",
+          "Rare": false,
+          "AbilityType": "F",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        }
+      ]
+    },
+    "Glacier": {
+      "Type": "Magic",
+      "Terra": false,
+      "Ventus": false,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Deep Freeze",
+          "Slot2": "Blizzaga",
+          "Rare": false,
+          "AbilityType": "E",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Deep Freeze",
+          "Slot2": "Triple Blizzaga",
+          "Rare": false,
+          "AbilityType": "F",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        }
+      ]
+    },
+    "Ice Barrage": {
+      "Type": "Magic",
+      "Terra": false,
+      "Ventus": false,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Blizzaga",
+          "Slot2": "Mine Shield",
+          "Rare": false,
+          "AbilityType": "F",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Blizzaga",
+          "Slot2": "Mine Square",
+          "Rare": false,
+          "AbilityType": "H",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        }
+      ]
+    },
+    "Firaga Burst": {
+      "Type": "Magic",
+      "Terra": false,
+      "Ventus": false,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Fira",
+          "Slot2": "Aeroga",
+          "Rare": true,
+          "AbilityType": "A",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Firaga",
+          "Slot2": "Aerora",
+          "Rare": true,
+          "AbilityType": "A",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Firaga",
+          "Slot2": "Aeroga",
+          "Rare": true,
+          "AbilityType": "B",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Firaga",
+          "Slot2": "Slow",
+          "Rare": true,
+          "AbilityType": "A",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Firaga",
+          "Slot2": "Stopra",
+          "Rare": true,
+          "AbilityType": "D",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Firaga",
+          "Slot2": "Stopga",
+          "Rare": true,
+          "AbilityType": "B",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        }
+      ]
+    },
+    "Raging Storm": {
+      "Type": "Magic",
+      "Terra": false,
+      "Ventus": false,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Fission Firaga",
+          "Slot2": "Firaga Burst",
+          "Rare": false,
+          "AbilityType": "B",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Fira",
+          "Slot2": "Fire Dash",
+          "Rare": true,
+          "AbilityType": "D",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Fira",
+          "Slot2": "Fire",
+          "Rare": true,
+          "AbilityType": "A",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Fira",
+          "Slot2": "Fira",
+          "Rare": true,
+          "AbilityType": "B",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Fira",
+          "Slot2": "Firaga",
+          "Rare": true,
+          "AbilityType": "A",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Firaga",
+          "Slot2": "Blitz",
+          "Rare": true,
+          "AbilityType": "D",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Firaga",
+          "Slot2": "Firaga",
+          "Rare": true,
+          "AbilityType": "B",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Fire Surge",
+          "Slot2": "Cartwheel",
+          "Rare": true,
+          "AbilityType": "C",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        }
+      ]
+    },
+    "Mega Flare": {
+      "Type": "Magic",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Fission Firaga",
+          "Slot2": "Crawling Fire",
+          "Rare": false,
+          "AbilityType": "B",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Quake": {
+      "Type": "Magic",
+      "Terra": true,
+      "Ventus": false,
+      "Aqua": false,
+      "Recipes": [
+        {
+          "Slot1": "Brutal Blast",
+          "Slot2": "Zero Graviga",
+          "Rare": false,
+          "AbilityType": "B",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Brutal Blast",
+          "Slot2": "Magnega",
+          "Rare": false,
+          "AbilityType": "C",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Brutal Blast",
+          "Slot2": "Brutal Blast",
+          "Rare": true,
+          "AbilityType": "N",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Stun Edge",
+          "Slot2": "Mine Shield",
+          "Rare": true,
+          "AbilityType": "O",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Binding Strike",
+          "Slot2": "Mine Square",
+          "Rare": true,
+          "AbilityType": "L",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        }
+      ]
+    },
+    "Meteor": {
+      "Type": "Magic",
+      "Terra": true,
+      "Ventus": false,
+      "Aqua": false,
+      "Recipes": [
+        {
+          "Slot1": "Geo Impact",
+          "Slot2": "Quake",
+          "Rare": false,
+          "AbilityType": "B",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Brutal Blast",
+          "Slot2": "Zero Graviga",
+          "Rare": true,
+          "AbilityType": "B",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Brutal Blast",
+          "Slot2": "Magnega",
+          "Rare": true,
+          "AbilityType": "C",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        }
+      ]
+    },
+    "Tornado": {
+      "Type": "Magic",
+      "Terra": false,
+      "Ventus": true,
+      "Aqua": false,
+      "Recipes": [
+        {
+          "Slot1": "Magnega",
+          "Slot2": "Aeroga",
+          "Rare": false,
+          "AbilityType": "N",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Aerora",
+          "Slot2": "Quick Blitz",
+          "Rare": true,
+          "AbilityType": "O",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Aerora",
+          "Slot2": "Aero",
+          "Rare": true,
+          "AbilityType": "M",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Aerora",
+          "Slot2": "Aerora",
+          "Rare": true,
+          "AbilityType": "N",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Aero",
+          "Slot2": "Quick Blitz",
+          "Rare": true,
+          "AbilityType": "G",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Aero",
+          "Slot2": "Thunder",
+          "Rare": true,
+          "AbilityType": "I",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Aero",
+          "Slot2": "Aero",
+          "Rare": true,
+          "AbilityType": "E",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        }
+      ]
+    },
+    "Transcendence": {
+      "Type": "Magic",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Magnet Spiral",
+          "Slot2": "Zero Graviga",
+          "Rare": false,
+          "AbilityType": "J",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Mini": {
+      "Type": "Magic",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Magnega",
+          "Slot2": "Magnega",
+          "Rare": false,
+          "AbilityType": "J",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Magnega",
+          "Slot2": "Bind",
+          "Rare": false,
+          "AbilityType": "I",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Magnera",
+          "Slot2": "Warp",
+          "Rare": false,
+          "AbilityType": "N",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        }
+      ]
+    },
+    "Blackout": {
+      "Type": "Magic",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Zero Gravity",
+          "Slot2": "Confuse",
+          "Rare": false,
+          "AbilityType": "M",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Zero Gravira",
+          "Slot2": "Confuse",
+          "Rare": false,
+          "AbilityType": "N",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Zero Gravira",
+          "Slot2": "Poison",
+          "Rare": false,
+          "AbilityType": "P",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Ignite": {
+      "Type": "Magic",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Bind",
+          "Slot2": "Fire",
+          "Rare": false,
+          "AbilityType": "A",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Bind",
+          "Slot2": "Fira",
+          "Rare": false,
+          "AbilityType": "C",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Stopra": {
+      "Type": "Magic",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Slow",
+          "Slot2": "Slow",
+          "Rare": false,
+          "AbilityType": "L",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Slow",
+          "Slot2": "Stop",
+          "Rare": false,
+          "AbilityType": "K",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Stop",
+          "Slot2": "Stop",
+          "Rare": false,
+          "AbilityType": "I",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Stopga": {
+      "Type": "Magic",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Stopra",
+          "Slot2": "Stop",
+          "Rare": false,
+          "AbilityType": "I",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Stopra",
+          "Slot2": "Stopra",
+          "Rare": false,
+          "AbilityType": "J",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Thunder Roll": {
+      "Type": "Movement",
+      "Terra": false,
+      "Ventus": true,
+      "Aqua": false,
+      "Recipes": [
+        {
+          "Slot1": "Dodge Roll",
+          "Slot2": "Thunder Surge",
+          "Rare": false,
+          "AbilityType": "P",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Dodge Roll",
+          "Slot2": "Thundaga",
+          "Rare": false,
+          "AbilityType": "L",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Dodge Roll",
+          "Slot2": "Stun Block",
+          "Rare": false,
+          "AbilityType": "L",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        }
+      ]
+    },
+    "Firewheel": {
+      "Type": "Movement",
+      "Terra": false,
+      "Ventus": false,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Cartwheel",
+          "Slot2": "Fire Surge",
+          "Rare": false,
+          "AbilityType": "B",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Cartwheel",
+          "Slot2": "Firaga",
+          "Rare": false,
+          "AbilityType": "B",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Cartwheel",
+          "Slot2": "Fission Firaga",
+          "Rare": false,
+          "AbilityType": "C",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        }
+      ]
+    },
+    "Ice Slide": {
+      "Type": "Movement",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Air Slide",
+          "Slot2": "Blizzard Edge",
+          "Rare": false,
+          "AbilityType": "F",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Air Slide",
+          "Slot2": "Blizzaga",
+          "Rare": false,
+          "AbilityType": "H",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Fire Glide": {
+      "Type": "Movement",
+      "Terra": false,
+      "Ventus": true,
+      "Aqua": false,
+      "Recipes": [
+        {
+          "Slot1": "Glide",
+          "Slot2": "Fire Surge",
+          "Rare": false,
+          "AbilityType": "C",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Glide",
+          "Slot2": "Firaga",
+          "Rare": false,
+          "AbilityType": "B",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        }
+      ]
+    },
+    "Homing Slide": {
+      "Type": "Movement",
+      "Terra": false,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Sliding Dash",
+          "Slot2": "Magnera",
+          "Rare": false,
+          "AbilityType": "P",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Sliding Dash",
+          "Slot2": "Air Slide",
+          "Rare": false,
+          "AbilityType": "C",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Magnet",
+          "Slot2": "Air Slide",
+          "Rare": false,
+          "AbilityType": "L",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": true
+        }
+      ]
+    },
+    "Renewal Block": {
+      "Type": "Defense",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": false,
+      "Recipes": [
+        {
+          "Slot1": "Block",
+          "Slot2": "Curaga",
+          "Rare": false,
+          "AbilityType": "P",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Block",
+          "Slot2": "Esuna",
+          "Rare": false,
+          "AbilityType": "C",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": false
+        }
+      ]
+    },
+    "Stun Block": {
+      "Type": "Defense",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": false,
+      "Recipes": [
+        {
+          "Slot1": "Block",
+          "Slot2": "Stun Edge",
+          "Rare": false,
+          "AbilityType": "L",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Block",
+          "Slot2": "Thundaga",
+          "Rare": false,
+          "AbilityType": "I",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": false
+        }
+      ]
+    },
+    "Poison Block": {
+      "Type": "Defense",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": false,
+      "Recipes": [
+        {
+          "Slot1": "Block",
+          "Slot2": "Poison Edge",
+          "Rare": false,
+          "AbilityType": "H",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Block",
+          "Slot2": "Poison",
+          "Rare": false,
+          "AbilityType": "P",
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": false
+        }
+      ]
+    },
+    "Renewal Barrier": {
+      "Type": "Defense",
+      "Terra": false,
+      "Ventus": false,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Barrier",
+          "Slot2": "Curaga",
+          "Rare": false,
+          "AbilityType": "P",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Barrier",
+          "Slot2": "Esuna",
+          "Rare": false,
+          "AbilityType": "N",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        }
+      ]
+    },
+    "Confuse Barrier": {
+      "Type": "Defense",
+      "Terra": false,
+      "Ventus": false,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Barrier",
+          "Slot2": "Confusion Strike",
+          "Rare": false,
+          "AbilityType": "C",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Barrier",
+          "Slot2": "Confuse",
+          "Rare": false,
+          "AbilityType": "L",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        }
+      ]
+    },
+    "Stop Barrier": {
+      "Type": "Defense",
+      "Terra": false,
+      "Ventus": false,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Barrier",
+          "Slot2": "Stopga",
+          "Rare": false,
+          "AbilityType": "C",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        }
+      ]
+    },
+    "Payback Fang": {
+      "Type": "Reprisal",
+      "Terra": true,
+      "Ventus": false,
+      "Aqua": false,
+      "Recipes": [
+        {
+          "Slot1": "Sliding Dash",
+          "Slot2": "Counter Hammer",
+          "Rare": false,
+          "AbilityType": "P",
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        }
+      ]
+    },
+    "Payback Raid": {
+      "Type": "Reprisal",
+      "Terra": false,
+      "Ventus": true,
+      "Aqua": false,
+      "Recipes": [
+        {
+          "Slot1": "Sliding Dash",
+          "Slot2": "Strike Raid",
+          "Rare": false,
+          "AbilityType": "P",
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        }
+      ]
+    },
+    "Payback Surge": {
+      "Type": "Reprisal",
+      "Terra": false,
+      "Ventus": false,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Sliding Dash",
+          "Slot2": "Fire Surge",
+          "Rare": false,
+          "AbilityType": "C",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Sliding Dash",
+          "Slot2": "Thunder Surge",
+          "Rare": false,
+          "AbilityType": "L",
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        }
+      ]
+    },
+    "Lightning Ray": {
+      "Type": "Shotlock",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Blitz",
+          "Slot2": "Air Slide",
+          "Rare": true,
+          "AbilityType": null,
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Fire Dash",
+          "Slot2": "Thunder Surge",
+          "Rare": true,
+          "AbilityType": null,
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Thundara",
+          "Slot2": "Binding Strike",
+          "Rare": true,
+          "AbilityType": null,
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Thundara",
+          "Slot2": "Thunder",
+          "Rare": true,
+          "AbilityType": null,
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Thundara",
+          "Slot2": "Thundara",
+          "Rare": true,
+          "AbilityType": null,
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Blitz",
+          "Slot2": "Dark Haze",
+          "Rare": true,
+          "AbilityType": null,
+          "Terra": true,
+          "Ventus": false,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Blitz",
+          "Slot2": "Aerial Slam",
+          "Rare": true,
+          "AbilityType": null,
+          "Terra": false,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Barrier Surge",
+          "Slot2": "Aeroga",
+          "Rare": true,
+          "AbilityType": null,
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        }
+      ]
+    },
+    "Meteor Shower": {
+      "Type": "Shotlock",
+      "Terra": false,
+      "Ventus": false,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Blitz",
+          "Slot2": "Zero Graviga",
+          "Rare": true,
+          "AbilityType": null,
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Thundaga",
+          "Slot2": "Strike Raid",
+          "Rare": true,
+          "AbilityType": null,
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Thundaga",
+          "Slot2": "Freeze Raid",
+          "Rare": true,
+          "AbilityType": null,
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Thundaga",
+          "Slot2": "Firaga",
+          "Rare": true,
+          "AbilityType": null,
+          "Terra": false,
+          "Ventus": false,
+          "Aqua": true
+        }
+      ]
+    },
+    "Bio Barrage": {
+      "Type": "Shotlock",
+      "Terra": true,
+      "Ventus": true,
+      "Aqua": true,
+      "Recipes": [
+        {
+          "Slot1": "Poison",
+          "Slot2": "Quick Blitz",
+          "Rare": true,
+          "AbilityType": null,
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Poison",
+          "Slot2": "Sliding Dash",
+          "Rare": true,
+          "AbilityType": null,
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Poison",
+          "Slot2": "Strike Raid",
+          "Rare": true,
+          "AbilityType": null,
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": true
+        },
+        {
+          "Slot1": "Poison",
+          "Slot2": "Block",
+          "Rare": true,
+          "AbilityType": null,
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": false
+        },
+        {
+          "Slot1": "Poison Edge",
+          "Slot2": "Block",
+          "Rare": true,
+          "AbilityType": null,
+          "Terra": true,
+          "Ventus": true,
+          "Aqua": false
+        }
+      ]
+    }
+  },
+  "AbilityTypes": {
+    "A": {
+      "Shimmering": "Fire Boost",
+      "Fleeting": "Magic Haste",
+      "Pulsing": "Leaf Bracer",
+      "Wellspring": "Air Combo Plus",
+      "Soothing": "HP Boost",
+      "Hungry": "HP Prize Plus",
+      "Abounding": "Link Prize Plus"
+    },
+    "B": {
+      "Shimmering": "Fire Boost",
+      "Fleeting": "Reload Boost",
+      "Pulsing": "Finish Boost",
+      "Wellspring": "Once More",
+      "Soothing": "Damage Syphon",
+      "Hungry": "HP Prize Plus",
+      "Abounding": "EXP Chance"
+    },
+    "C": {
+      "Shimmering": "Fire Screen",
+      "Fleeting": "Attack Haste",
+      "Pulsing": "Finish Boost",
+      "Wellspring": "Combo Plus",
+      "Soothing": "HP Boost",
+      "Hungry": "HP Prize Plus",
+      "Abounding": "Link Prize Plus"
+    },
+    "D": {
+      "Shimmering": "Fire Screen",
+      "Fleeting": "Attack Haste",
+      "Pulsing": "Leaf Bracer",
+      "Wellspring": "Combo Plus",
+      "Soothing": "HP Boost",
+      "Hungry": "HP Prize Plus",
+      "Abounding": "Link Prize Plus"
+    },
+    "E": {
+      "Shimmering": "Blizzard Boost",
+      "Fleeting": "Magic Haste",
+      "Pulsing": "Leaf Bracer",
+      "Wellspring": "Combo Plus",
+      "Soothing": "Item Boost",
+      "Hungry": "HP Prize Plus",
+      "Abounding": "Lucky Strike"
+    },
+    "F": {
+      "Shimmering": "Blizzard Boost",
+      "Fleeting": "Reload Boost",
+      "Pulsing": "Second Chance",
+      "Wellspring": "Air Combo Plus",
+      "Soothing": "Damage Syphon",
+      "Hungry": "HP Prize Plus",
+      "Abounding": "Lucky Strike"
+    },
+    "G": {
+      "Shimmering": "Blizzard Screen",
+      "Fleeting": "Attack Haste",
+      "Pulsing": "Leaf Bracer",
+      "Wellspring": "Air Combo Plus",
+      "Soothing": "Item Boost",
+      "Hungry": "HP Prize Plus",
+      "Abounding": "Lucky Strike"
+    },
+    "H": {
+      "Shimmering": "Blizzard Screen",
+      "Fleeting": "Magic Haste",
+      "Pulsing": "Combo F Boost",
+      "Wellspring": "Air Combo Plus",
+      "Soothing": "Item Boost",
+      "Hungry": "HP Prize Plus",
+      "Abounding": "EXP Walker"
+    },
+    "I": {
+      "Shimmering": "Thunder Boost",
+      "Fleeting": "Magic Haste",
+      "Pulsing": "Combo F Boost",
+      "Wellspring": "Air Combo Plus",
+      "Soothing": "HP Boost",
+      "Hungry": "Treasure Magnet",
+      "Abounding": "Link Prize Plus"
+    },
+    "J": {
+      "Shimmering": "Thunder Boost",
+      "Fleeting": "Reload Boost",
+      "Pulsing": "Combo F Boost",
+      "Wellspring": "Once More",
+      "Soothing": "Defender",
+      "Hungry": "Treasure Magnet",
+      "Abounding": "EXP Chance"
+    },
+    "K": {
+      "Shimmering": "Thunder Screen",
+      "Fleeting": "Attack Haste",
+      "Pulsing": "Finish Boost",
+      "Wellspring": "Combo Plus",
+      "Soothing": "HP Boost",
+      "Hungry": "Treasure Magnet",
+      "Abounding": "Link Prize Plus"
+    },
+    "L": {
+      "Shimmering": "Thunder Screen",
+      "Fleeting": "Attack Haste",
+      "Pulsing": "Finish Boost",
+      "Wellspring": "Combo Plus",
+      "Soothing": "HP Boost",
+      "Hungry": "Treasure Magnet",
+      "Abounding": "Lucky Strike"
+    },
+    "M": {
+      "Shimmering": "Cure Boost",
+      "Fleeting": "Magic Haste",
+      "Pulsing": "Combo F Boost",
+      "Wellspring": "Combo Plus",
+      "Soothing": "Item Boost",
+      "Hungry": "Treasure Magnet",
+      "Abounding": "Lucky Strike"
+    },
+    "N": {
+      "Shimmering": "Cure Boost",
+      "Fleeting": "Reload Boost",
+      "Pulsing": "Second Chance",
+      "Wellspring": "Combo Plus",
+      "Soothing": "Defender",
+      "Hungry": "Treasure Magnet",
+      "Abounding": "Lucky Strike"
+    },
+    "O": {
+      "Shimmering": "Dark Screen",
+      "Fleeting": "Attack Haste",
+      "Pulsing": "Finish Boost",
+      "Wellspring": "Air Combo Plus",
+      "Soothing": "Item Boost",
+      "Hungry": "Treasure Magnet",
+      "Abounding": "Lucky Strike"
+    },
+    "P": {
+      "Shimmering": "Dark Screen",
+      "Fleeting": "Magic Haste",
+      "Pulsing": "Combo F Boost",
+      "Wellspring": "Air Combo Plus",
+      "Soothing": "Item Boost",
+      "Hungry": "Treasure Magnet",
+      "Abounding": "EXP Walker"
+    }
+  }
+}
