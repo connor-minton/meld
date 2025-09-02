@@ -19,6 +19,9 @@ SRCS := $(shell find $(SRC_DIRS) -name '*.cpp')
 # As an example, ./your_dir/hello.cpp turns into ./build/./your_dir/hello.o
 OBJS := $(SRCS:%.cpp=$(BUILD_DIR)/%.o)
 
+# Add special object data.o
+OBJS += $(BUILD_DIR)/data.o
+
 # String substitution (suffix version without %).
 # As an example, ./build/hello.o turns into ./build/hello.d
 DEPS := $(OBJS:.o=.d)
@@ -43,6 +46,16 @@ TEST_DEPS := $(TEST_OBJS:.o=.d)
 
 .PHONY: all
 all: $(BUILD_DIR)/$(BIN_TARGET) $(BUILD_DIR)/$(TEST_TARGET)
+
+# Special object that contains the data
+$(BUILD_DIR)/data.o: src/data.json src/data.h
+	@mkdir -p $(dir $@)
+	echo '#include "data.h"' > $(BUILD_DIR)/data.cpp
+	echo 'namespace ccm::meld {' >> $(BUILD_DIR)/data.cpp
+	xxd -i -n meldData src/data.json \
+		| sed 's/unsigned/const unsigned/' >> $(BUILD_DIR)/data.cpp
+	echo '}' >> $(BUILD_DIR)/data.cpp
+	$(CXX) $(CPPFLAGS) $(CXXFLAGS) -c $(BUILD_DIR)/data.cpp -o $@
 
 # Build step for C++ source
 $(BUILD_DIR)/test/%.o: INC_FLAGS += -Itest
