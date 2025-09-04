@@ -1,0 +1,39 @@
+#ifndef CCM_MELD_DATABASE_H
+#define CCM_MELD_DATABASE_H
+
+#include "data.h"
+
+#include <nlohmann/json.hpp>
+
+#include <optional>
+
+namespace ccm::meld {
+
+class Database {
+public:
+   enum class Character { Terra, Ventus, Aqua };
+
+   struct Filters {
+      Character character;
+      std::optional<std::string> outputCommand;
+      std::vector<std::string> inputCommands;
+      std::optional<std::string> ability;
+   };
+
+   struct Production {
+      std::string input1;
+      std::string input2;
+      std::string output;
+      std::optional<char> abilityType;
+   };
+
+   static const nlohmann::json &data();
+   static std::vector<Production> filtered(const Filters &filters);
+
+private:
+   static std::optional<nlohmann::json> _data;
+};
+
+} // namespace ccm::meld
+
+#endif
