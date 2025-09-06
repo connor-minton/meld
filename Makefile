@@ -37,7 +37,7 @@ INC_FLAGS = $(addprefix -I,$(INC_DIRS))
 # The -MMD and -MP flags together generate Makefiles for us!
 # These files will have .d instead of .o as the output. The .o files will also
 # be generated.
-CPPFLAGS = $(INC_FLAGS) -MMD -MP
+CPPFLAGS = $(INC_FLAGS) -MMD -MP -DJSON_DIAGNOSTICS=1
 
 TEST_TARGET := test-runner
 TEST_SRCS := $(shell find test -name '*.cpp')
