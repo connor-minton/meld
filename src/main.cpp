@@ -25,9 +25,28 @@ int main(int argc, char **argv) {
       return 1;
    }
 
-   for (const auto &prod : Database::filtered(po.filters())) {
-      cout << prod.input1 << " + " << prod.input2 << " => "
-           << prod.output;
+   size_t col1 = 0;
+   size_t col2 = 0;
+   size_t col3 = 0;
+
+   auto matchingProductions = Database::filtered(po.filters());
+
+   for (const auto &prod : matchingProductions) {
+      if (prod.input1.size() > col1) {
+         col1 = prod.input1.size();
+      }
+      if (prod.input2.size() > col2) {
+         col2 = prod.input2.size();
+      }
+      if (prod.output.size() > col3) {
+         col3 = prod.output.size();
+      }
+   }
+
+   for (const auto &prod : matchingProductions) {
+      cout << setw(col1) << left << prod.input1 << " + "
+           << setw(col2) << left << prod.input2 << " => "
+           << setw(col3) << left << prod.output;
       if (prod.abilityType) {
          cout << " [" << *prod.abilityType << ']';
       }
