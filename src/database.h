@@ -6,6 +6,7 @@
 #include <nlohmann/json.hpp>
 
 #include <optional>
+#include <set>
 
 namespace ccm::meld {
 
@@ -32,6 +33,7 @@ public:
 
 private:
    static std::optional<nlohmann::json> _data;
+   static std::map<std::string, std::set<char>> _abilities;
 };
 
 } // namespace ccm::meld

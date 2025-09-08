@@ -8,6 +8,7 @@ namespace ccm::meld {
 class StringUtils {
 public:
    static std::string toLower(const std::string &s);
+   static bool startsWith(const std::string &s, const std::string &prefix);
 };
 
 } // namespace ccm::meld

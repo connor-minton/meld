@@ -63,13 +63,13 @@ void ProgramOptions::parse(int argc, char **argv) {
    }
 
    string character = StringUtils::toLower(argv[optind]);
-   if (string("terra").find(character) == 0) {
+   if (StringUtils::startsWith("terra", character)) {
       _filters.character = Database::Character::Terra;
    }
-   else if (string("ventus").find(character) == 0) {
+   else if (StringUtils::startsWith("ventus", character)) {
       _filters.character = Database::Character::Ventus;
    }
-   else if (string("aqua").find(character) == 0) {
+   else if (StringUtils::startsWith("aqua", character)) {
       _filters.character = Database::Character::Aqua;
    }
    else {
