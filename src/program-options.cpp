@@ -56,24 +56,38 @@ void ProgramOptions::parse(int argc, char **argv) {
    int numPositional = argc - optind;
 
    if (numPositional <= 0) {
-      throw Exception("Expected character (Terra, Ventus, or Aqua)");
+      throw Exception("Expected character (Terra, Ventus, or Aqua) "
+                      "or mode (abilities)");
    }
    if (numPositional > 1) {
       throw Exception("No more than one positional argument is allowed");
    }
 
-   string character = StringUtils::toLower(argv[optind]);
-   if (StringUtils::startsWith("terra", character)) {
-      _filters.character = Database::Character::Terra;
-   }
-   else if (StringUtils::startsWith("ventus", character)) {
-      _filters.character = Database::Character::Ventus;
-   }
-   else if (StringUtils::startsWith("aqua", character)) {
-      _filters.character = Database::Character::Aqua;
+   string mode = StringUtils::toLower(argv[optind]);
+   if (StringUtils::startsWith("abilities", mode)) {
+      if (mode.size() < 2) {
+         ostringstream oss;
+         oss << "'" << mode << "' is ambiguous. "
+             << "Did you mean 'Aqua' or 'abilities'?";
+         throw Exception(oss.str());
+      }
+      _mode = Mode::ShowAbilities;
    }
    else {
-      throw Exception("Valid values for character are Terra, Ventus, and Aqua");
+      _mode = Mode::Filter;
+      if (StringUtils::startsWith("terra", mode)) {
+         _filters.character = Database::Character::Terra;
+      }
+      else if (StringUtils::startsWith("ventus", mode)) {
+         _filters.character = Database::Character::Ventus;
+      }
+      else if (StringUtils::startsWith("aqua", mode)) {
+         _filters.character = Database::Character::Aqua;
+      }
+      else {
+         throw Exception("Valid values for character are Terra, Ventus, and "
+                         "Aqua");
+      }
    }
 }
 

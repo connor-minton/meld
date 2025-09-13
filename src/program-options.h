@@ -7,12 +7,18 @@ namespace ccm::meld {
 
 class ProgramOptions {
 public:
+   enum class Mode { Filter, ShowAbilities };
+
    void parse(int argc, char **argv);
+
+   Mode mode() const
+      { return _mode; }
 
    const Database::Filters &filters() const
       { return _filters; }
 
 private:
+   Mode _mode{};
    Database::Filters _filters{};
 };
 
