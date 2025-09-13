@@ -47,6 +47,15 @@ TEST_DEPS := $(TEST_OBJS:.o=.d)
 .PHONY: all
 all: $(BUILD_DIR)/$(BIN_TARGET) $(BUILD_DIR)/$(TEST_TARGET)
 
+.PHONY: install
+install: $(BUILD_DIR)/$(BIN_TARGET)
+	@mkdir -p $(HOME)/bin
+	cp $(BUILD_DIR)/$(BIN_TARGET) $(HOME)/bin
+
+.PHONY: uninstall
+uninstall:
+	rm -f $(HOME)/bin/$(BIN_TARGET)
+
 # Special object that contains the data
 $(BUILD_DIR)/data.o: src/data.json src/data.h
 	@mkdir -p $(dir $@)
