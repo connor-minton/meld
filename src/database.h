@@ -26,6 +26,7 @@ public:
       std::string input2;
       std::string output;
       std::optional<char> abilityType;
+      bool rare;
    };
 
    static const nlohmann::json &data();

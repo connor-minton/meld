@@ -118,6 +118,7 @@ Database::filtered(const Filters &filters) {
          production.input2 = recipe.at("Slot2");
          production.output = commandName;
          production.abilityType = foundAbilityType;
+         production.rare = recipe.at("Rare").get<bool>();
       }
    }
 

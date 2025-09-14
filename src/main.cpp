@@ -92,8 +92,15 @@ int main(int argc, char **argv) try {
          cout << setw(col1) << left << prod.input1 << " + "
               << setw(col2) << left << prod.input2 << " => "
               << setw(col3) << left << prod.output;
-         if (prod.abilityType) {
-            cout << " [" << *prod.abilityType << ']';
+         if (prod.abilityType || prod.rare) {
+            cout << " [";
+            if (prod.abilityType) {
+               cout << *prod.abilityType;
+            }
+            if (prod.rare) {
+               cout << '*';
+            }
+            cout << ']';
          }
          cout << '\n';
       }
