@@ -16,13 +16,15 @@ void ProgramOptions::parse(int argc, char **argv) {
       {"input", required_argument, nullptr, 'i'},
       {"output", required_argument, nullptr, 'o'},
       {"ability", required_argument, nullptr, 'a'},
+      {"ability-type", required_argument, nullptr, 't'},
       {}
    };
 
    _filters = Database::Filters{};
 
    int opt;
-   while ((opt = getopt_long(argc, argv, ":i:o:a:", longopts, nullptr)) != -1) {
+   while ((opt = getopt_long(argc, argv, ":i:o:a:t:", longopts, nullptr)) != -1)
+   {
       switch (opt) {
          case 'i':
             if (_filters.inputCommands.size() == 2) {
@@ -41,6 +43,15 @@ void ProgramOptions::parse(int argc, char **argv) {
                throw Exception("No more than one ability is allowed");
             }
             _filters.ability = optarg;
+            break;
+         case 't':
+            if (_filters.abilityType) {
+               throw Exception("No more than one ability type is allowed");
+            }
+            if (strlen(optarg) != 1) {
+               throw Exception("Ability type is a single character");
+            }
+            _filters.abilityType = toupper((unsigned char)optarg[0]);
             break;
          case ':':
             throw Exception("Option '" + string(argv[optind])

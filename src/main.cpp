@@ -20,8 +20,8 @@ int main(int argc, char **argv) try {
       cerr << "usage: meld [--input <command1> [--input <command2>]]\n"
               "            [--output <output-command>]\n"
               "            [--ability <ability>]\n"
-              "            <character (Terra|Ventus|Aqua)>\n\n"
-              "       meld abilities\n";
+              "            [--ability-type <ability-type>]\n"
+              "            Terra|Ventus|Aqua|abilities\n";
 
       cerr << "error: " << ex.what() << '\n';
       return 1;
@@ -32,6 +32,12 @@ int main(int argc, char **argv) try {
       for (const auto &[abilityType, crystals]
               : Database::data().at("AbilityTypes").items())
       {
+         if (po.filters().abilityType
+             && *po.filters().abilityType != abilityType[0])
+         {
+            continue;
+         }
+
          optional<string> abilityFilter = po.filters().ability;
          if (abilityFilter) {
             abilityFilter = StringUtils::toLower(*abilityFilter);
@@ -54,7 +60,7 @@ int main(int argc, char **argv) try {
             }
          }
 
-         if (width > 0) {
+         if (!filtered.empty()) {
             if (first) {
                first = false;
             }

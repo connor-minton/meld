@@ -106,11 +106,18 @@ Database::filtered(const Filters &filters) {
          if (lowerFilters.ability) {
             auto abilityIt = _abilities.find(*lowerFilters.ability);
             if (abilityIt == _abilities.end()
+                || !foundAbilityType
                 || abilityIt->second.find(*foundAbilityType)
                       == abilityIt->second.end())
             {
                continue;
             }
+         }
+
+         if (filters.abilityType
+             && (!foundAbilityType || *foundAbilityType != filters.abilityType))
+         {
+            continue;
          }
 
          auto &production = productions.emplace_back();

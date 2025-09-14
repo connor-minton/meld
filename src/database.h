@@ -19,6 +19,7 @@ public:
       std::optional<std::string> outputCommand;
       std::vector<std::string> inputCommands;
       std::optional<std::string> ability;
+      std::optional<char> abilityType;
    };
 
    struct Production {
